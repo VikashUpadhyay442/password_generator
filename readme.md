@@ -1,4 +1,4 @@
-#PASSWORD GENERATOR
+ #PASSWORD GENERATOR
 
 It is a project i took as a 1 hour challenge to practice python it uses class and module and importing them as needed.
 
@@ -36,9 +36,9 @@ This project is a fun 1 hour project i took to practice classes and module in py
 
 ### Library Used
 
--**Python 3**: The core programming language used is Python 3.
--**'Random'**: This is an inbuilt python library which i used to choose random characters to be in password.
--**'Colorama'**: This is a third party library which i used to add colored text directly in CLI to make it much more attractive.
+- **Python 3**: The core programming language used is Python 3.
+- **'Random'**: This is an inbuilt python library which i used to choose random characters to be in password.
+- **'Colorama'**: This is a third party library which i used to add colored text directly in CLI to make it much more attractive.
 
 ### Utilities
 
