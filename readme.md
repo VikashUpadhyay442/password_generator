@@ -1,4 +1,4 @@
- #PASSWORD GENERATOR
+# PASSWORD GENERATOR
 
 It is a project i took as a 1 hour challenge to practice python it uses class and module and importing them as needed.
 
